@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #f1f5f9; /* slate-100, matches light app background */
+  transition: background-color 0.2s ease;
+}
+
+.dark body {
+  background-color: #0f172a; /* slate-900, matches dark app background */
+}
