@@ -18,6 +18,6 @@ export const CONVERSATIONS_TABLE_ID = "conversations";
 export const MESSAGES_TABLE_ID = "messages";
 export const NOTIFICATIONS_TABLE_ID = "notifications";
 export const BOOKMARKS_TABLE_ID = "bookmarks";
-export const AVATARS_BUCKET_ID = "avatars";
+export const AVATARS_BUCKET_ID = "profile-images";
 export const REVIEWS_TABLE_ID = "reviews";
 export const COMMENTS_TABLE_ID = "comments";
